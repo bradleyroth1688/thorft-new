@@ -1,5 +1,24 @@
 [
   {
+    "title": "Why You Should Never Write an Index Call | Jay Hatfield, Infrastructure Capital",
+    "date": "2026-11-29",
+    "guest": "Jay Hatfield, Infrastructure Capital",
+    "company": "Why You Should Never Write an Index Call",
+    "duration": "35 min",
+    "youtubeId": "NX83q6IFR1o",
+    "audioUrl": "https://www.buzzsprout.com/2162961/episodes/20167407-why-you-should-never-write-an-index-call-jay-hatfield-infrastructure-capital.mp3",
+    "description": "<p>Jay Hatfield started as a CPA at Ernst & Young, earned his MBA at Wharton, spent about 15 years as an energy and pipeline investment banker, and ran income strategies at hedge funds including SAC Capital. He co-founded a pipeline company that's now public and built Infrastructure Capital into a roughly $4 billion firm known for high-yield fixed income and equity income ETFs. He also founded Tutoring America, a nonprofit that provides tutoring, technology, financial literacy training, and matching contributions to children's investment accounts for low-income students.</p><p>In this episode, Jay walks through QVOL, the InfraCap Nasdaq Option Income ETF, launched May 12. Unlike most covered call funds, QVOL writes calls on individual stocks rather than the index. Jay explains why: index calls cap upside in a market that generally rises over time, while individual calls let the team sell upside only where a stock looks fully valued and is meeting technical resistance. Individual stocks also carry much higher implied volatility than the index, so the premiums are larger. He uses AMD as an example and explains why the fund writes short-dated calls, usually two to three weeks out, to collect premium faster and keep the flexibility to rebuy positions that get called away.</p><p>Jay also covers how his team builds its own earnings estimates and uses PEG ratios to decide which stocks to own and where to write calls, why QVOL leaves out non-tech Nasdaq names like Kraft Heinz and Costco and ends up about 70% tech, and how advisors can use the fund as a sleeve for clients who want both income and growth. He closes with the ETFs he likes outside his own lineup, including TLT, and why he thinks investors should rely on data rather than opinions.</p>",
+    "slug": "why-you-should-never-write-an-index-call-jay-hatfield-infrastructure-capital",
+    "keyTopics": [
+      "Why index calls cap upside",
+      "Writing calls one stock at a time",
+      "Own estimates and PEG ratios",
+      "Short-dated calls and faster decay",
+      "Leaving out non-tech Nasdaq names"
+    ],
+    "summary": "Jay Hatfield of Infrastructure Capital explains why his Nasdaq option income fund writes short-dated covered calls on individual stocks instead of the index, how the team uses its own earnings estimates and PEG ratios to pick where to write, and why it leaves out non-tech Nasdaq names its models see as overvalued."
+  },
+  {
     "title": "Bonds Broke as a Diversifier. Here's What Fills the Gap | Andrew Beer, DBi",
     "date": "2026-11-22",
     "guest": "Andrew Beer, DBi",

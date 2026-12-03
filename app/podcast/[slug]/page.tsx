@@ -144,6 +144,13 @@ export default function EpisodePage({ params }: { params: { slug: string } }) {
                 <time dateTime={ep.date}>{fmtDate(ep.date)}</time>
                 <span>&middot;</span>
                 <span>{ep.duration}</span>
+                <span>&middot;</span>
+                <span>
+                  Hosted by{" "}
+                  <a href="https://bradroth.com/" className="text-gray-300 underline decoration-gold-400/40 hover:text-gold-400">
+                    Brad Roth
+                  </a>
+                </span>
               </div>
 
               {/* Key Topics */}

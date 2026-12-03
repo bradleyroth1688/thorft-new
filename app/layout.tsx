@@ -45,8 +45,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    site: "@Bradr_thor",
-    creator: "@Bradr_thor",
+    site: "@bradrroth",
+    creator: "@bradrroth",
     images: ["https://thorft.com/og-image.jpg"],
   },
   robots: {

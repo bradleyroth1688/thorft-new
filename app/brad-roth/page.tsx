@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    creator: "@Bradr_thor",
+    creator: "@bradrroth",
     title: "Brad Roth — Founder & CIO, THOR Financial Technologies",
     description:
       "Founder & CIO of THOR Financial Technologies. Systematic investing, signal processing. Pittsburgh, PA.",
@@ -78,6 +78,12 @@ export default function BradRothPage() {
               </p>
               <div className="flex flex-wrap gap-4 mt-6">
                 <a
+                  href="https://bradroth.com/"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 bg-gold-400/20 hover:bg-gold-400/30 border border-gold-400/40 rounded-lg text-sm font-medium text-gold-400 transition-colors"
+                >
+                  bradroth.com
+                </a>
+                <a
                   href="https://www.linkedin.com/in/brad-roth-thor/"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -89,7 +95,7 @@ export default function BradRothPage() {
                   LinkedIn
                 </a>
                 <a
-                  href="https://x.com/Bradr_thor"
+                  href="https://x.com/bradrroth"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-5 py-2.5 bg-white/10 hover:bg-gold-400/20 border border-white/20 rounded-lg text-sm font-medium transition-colors"
@@ -97,7 +103,7 @@ export default function BradRothPage() {
                   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                   </svg>
-                  @Bradr_thor
+                  @bradrroth
                 </a>
                 <a
                   href="https://www.youtube.com/@Brad_Roth"

@@ -1,5 +1,24 @@
 [
   {
+    "title": "Defined Exposure, Not Defined Outcome: Rethinking Buffered ETFs | Erik Ogard, Buffer Labs",
+    "date": "2026-12-13",
+    "guest": "Erik Ogard, Buffer Labs",
+    "company": "Defined Exposure, Not Defined Outcome: Rethinking Buffered ETFs",
+    "duration": "34 min",
+    "youtubeId": "AyGddoE7mj0",
+    "audioUrl": "https://www.buzzsprout.com/2162961/episodes/20235823-defined-exposure-not-defined-outcome-rethinking-buffered-etfs-erik-ogard-buffer-labs.mp3",
+    "description": "<p>Erik Ogard started at Russell Investments in 1990 as an intern, after a professor talked him out of law school. He became a portfolio manager at 34, grew a fund from $3.5 billion to $7.5 billion, led research for Russell's hedge fund of funds through the financial crisis, and later co-founded a CTA trading levered S&P and VIX futures. While managing buffered ETFs at a wealth management firm, he found a big gap between how the products are marketed and how they actually behave, and he co-founded Buffer Labs with his son to model the options inside every buffered ETF on the market.</p><p>In this episode, Erik explains why the reset date can matter more than anything else in a traditional buffered ETF. He walks through how his modeling led him to the August and October series of a PGIM buffer ladder, each adding about 120 basis points of upside with the same downside protection, while most of the market sat in January. He also explains how funds in the BUFR ladder that differed only by reset date were at times about 20 percentage points apart. That research led to BFLB, the Buffer Labs US Equity Dynamic Buffer ETF, which passed its one-year anniversary in October. Instead of resetting on one fixed day a year, BFLB can reset on any trading day, uses four- to nine-month option terms, adjusts its buffer size and starting point, and can pay up for a better cap. Erik calls the result \"defined exposure\" rather than \"defined outcome.\"</p><p>Erik also covers how advisors can explain BFLB to clients using a bath-temperature analogy, why the ETF structure avoids the tax cost of frequent resets, why he thinks buffered ETFs are taking assets from structured notes and indexed annuities, and where BFLB fits as a more defensive equity holding for clients near retirement. He shares first-year figures, including about 60% upside capture and 40% downside capture, and names CAOS as an ETF he likes outside his own lineup.</p>",
+    "slug": "defined-exposure-not-defined-outcome-rethinking-buffered-etfs-erik-ogard-buffer-",
+    "keyTopics": [
+      "Why the reset date drives a buffered ETF",
+      "Defined exposure versus defined outcome",
+      "Resetting on any trading day",
+      "Shorter option terms and gamma",
+      "Where buffered ETFs take share from"
+    ],
+    "summary": "Erik Ogard of Buffer Labs explains why the reset date can matter more than anything else in a traditional buffered ETF, how BFLB resets on any trading day with four- to nine-month option terms and a flexible buffer, and why he thinks buffered ETFs are taking assets from structured notes and indexed annuities."
+  },
+  {
     "title": "Own the S&P 500 Without Elon Musk | Dan Weiskopf, Subversive ETFs",
     "date": "2026-12-06",
     "guest": "Dan Weiskopf, Subversive ETFs",

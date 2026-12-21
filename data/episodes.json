@@ -1,5 +1,24 @@
 [
   {
+    "title": "Value Funds Are Not Dividend Funds: How VTVX Earns Its Income | David Nicholas, XFUNDS",
+    "date": "2026-12-20",
+    "guest": "David Nicholas, XFUNDS",
+    "company": "Value Funds Are Not Dividend Funds: How VTVX Earns Its Income",
+    "duration": "27 min",
+    "youtubeId": "tdqI__gc9tY",
+    "audioUrl": "https://www.buzzsprout.com/2162961/episodes/20270817-value-funds-are-not-dividend-funds-how-vtvx-earns-its-income-david-nicholas-xfunds.mp3",
+    "description": "<p>David Nicholas built a private wealth practice in Atlanta over about 20 years, mostly helping retirees keep what they had built and draw income from it. During COVID he turned that work into funds, starting with FIX, a Treasury-based fund. In 2026 his firm, XFUNDS, grew from three ETFs to 16.<br/><br/>In this episode, David explains VTVX, the newest XFUNDS ETF, which pairs value stocks with an options income overlay. He makes the case that value funds are not dividend funds: many value companies pay no dividend, so VTVX gets its income by selling call spreads and put spreads together as an iron condor. He walks through how the value names are screened, why matched premiums on both sides reduce the directional bet, why the fund sets its distribution target well below implied volatility, and how XFUNDS works with the options trading team at Tidal.<br/><br/>David also covers where VTVX fits in an advisor's equity sleeve, how the 16-fund lineup splits into core and satellite holdings, what XFUNDS plans for 2027, why he wants to build a better buffer ETF, and why he recommends the Business of Advice podcast.</p>",
+    "slug": "value-funds-are-not-dividend-funds-how-vtvx-earns-its-income-david-nicholas-xfun",
+    "keyTopics": [
+      "Value funds are not dividend funds",
+      "How the value screen picks names",
+      "Iron condor income on value stocks",
+      "Why matched premiums reduce the directional bet",
+      "Working with Tidal's options desk"
+    ],
+    "summary": "David Nicholas of XFUNDS explains why value funds are not dividend funds, how VTVX screens value stocks and earns its income by selling call spreads and put spreads together as an iron condor, why value's lower volatility keeps its distribution target modest, and how XFUNDS works with the options desk at Tidal."
+  },
+  {
     "title": "Defined Exposure, Not Defined Outcome: Rethinking Buffered ETFs | Erik Ogard, Buffer Labs",
     "date": "2026-12-13",
     "guest": "Erik Ogard, Buffer Labs",

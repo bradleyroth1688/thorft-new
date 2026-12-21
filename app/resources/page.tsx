@@ -50,6 +50,27 @@ export default function ResourcesPage() {
         </div>
       </section>
 
+      {/* Engineered Beta white paper */}
+      <section className="section-padding bg-white pb-0">
+        <div className="container-max mx-auto">
+          <div className="bg-gradient-to-br from-navy-800 to-navy-700 rounded-2xl p-8 md:p-12 text-white">
+            <div className="grid md:grid-cols-2 gap-8 items-center">
+              <div>
+                <span className="inline-block px-3 py-1 bg-gold-400 text-navy-800 rounded text-xs font-bold mb-4">NEW WHITE PAPER</span>
+                <h2 className="text-3xl font-bold mb-4">The Static Index Problem: Why Investing Needs Engineered Beta</h2>
+                <p className="text-gray-300 mb-6 leading-relaxed">
+                  Smart beta changed what an index owns. Engineered Beta changes how much risk it holds, and when. Brad Roth defines the category, sets out the four tests a strategy must pass, and shows how two THOR indexes apply them.
+                </p>
+                <Link href="/engineered-beta" className="text-gold-400 underline text-sm">Read the summary first</Link>
+              </div>
+              <div className="bg-white/5 rounded-xl p-8 border border-white/10">
+                <WhitepaperForm paper="static-index-problem" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Whitepaper */}
       <section className="section-padding bg-white">
         <div className="container-max mx-auto">

@@ -10,7 +10,10 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Too many requests. Please try again later." }, { status: 429 });
     }
 
-    const { email, name, firm, honeypot, turnstileToken } = await req.json();
+    const { email, name, firm, honeypot, turnstileToken, paper } = await req.json();
+    const P = paper === "static-index-problem"
+      ? { title: "The Static Index Problem", file: "the-static-index-problem.pdf" }
+      : { title: "Signal Processing 101", file: "signal-processing-101.pdf" };
 
     if (!email || !email.includes("@")) {
       return NextResponse.json({ error: "Valid email required" }, { status: 400 });
@@ -55,17 +58,17 @@ export async function POST(req: NextRequest) {
       await resend.emails.send({
         from: fromAddr,
         to: email,
-        subject: "Your Copy of Signal Processing 101 — THOR Financial Technologies",
+        subject: `Your Copy of ${P.title} — THOR Financial Technologies`,
         html: `
           <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 600px; margin: 0 auto; padding: 40px 20px;">
-            <h1 style="color: #1a2332; font-size: 24px; margin-bottom: 16px;">Signal Processing 101</h1>
+            <h1 style="color: #1a2332; font-size: 24px; margin-bottom: 16px;">${P.title}</h1>
             <p style="color: #4a5568; font-size: 16px; line-height: 1.6;">
               ${name ? `Hi ${name}, thanks` : "Thanks"} for your interest in THOR's systematic approach. Here's your copy of our whitepaper.
             </p>
             <p style="margin: 24px 0;">
-              <a href="https://thorft.com/documents/signal-processing-101.pdf" 
+              <a href="https://thorft.com/documents/${P.file}" 
                  style="display: inline-block; background: #c5a047; color: #1a2332; padding: 12px 24px; text-decoration: none; border-radius: 6px; font-weight: 600;">
-                Download Signal Processing 101 (PDF)
+                Download ${P.title} (PDF)
               </a>
             </p>
             <p style="color: #4a5568; font-size: 16px; line-height: 1.6;">
@@ -86,7 +89,7 @@ export async function POST(req: NextRequest) {
         to: process.env.LEAD_NOTIFY_EMAIL || "broth@thoranalytics.com",
         replyTo: email,
         subject: `Whitepaper Download: ${name || email}${firm ? ` (${firm})` : ""}`,
-        html: `<p><strong>${name || "Unknown"}</strong> (${email})${firm ? ` from <strong>${firm}</strong>` : ""} just downloaded Signal Processing 101.</p>`,
+        html: `<p><strong>${name || "Unknown"}</strong> (${email})${firm ? ` from <strong>${firm}</strong>` : ""} just downloaded ${P.title}.</p>`,
       });
     }
 

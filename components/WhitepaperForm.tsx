@@ -3,11 +3,16 @@
 import { useCallback, useRef, useState } from "react";
 import Script from "next/script";
 
-const WHITEPAPER_URL = "/documents/signal-processing-101.pdf";
+const PAPERS = {
+  "signal-processing-101": "/documents/signal-processing-101.pdf",
+  "static-index-problem": "/documents/the-static-index-problem.pdf",
+} as const;
+type Paper = keyof typeof PAPERS;
 
 const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
 
-export default function WhitepaperForm() {
+export default function WhitepaperForm({ paper = "signal-processing-101" }: { paper?: Paper }) {
+  const WHITEPAPER_URL = PAPERS[paper];
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [firm, setFirm] = useState("");
@@ -40,6 +45,7 @@ export default function WhitepaperForm() {
         name,
         firm,
         honeypot,
+        paper,
         turnstileToken: turnstileRef.current || undefined,
       }),
     }).catch(() => {});

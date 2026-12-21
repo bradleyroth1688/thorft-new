@@ -85,21 +85,21 @@ export default function HomePage() {
           <div className="container-max mx-auto relative z-10">
             <div className="max-w-4xl">
               <span className="inline-block px-4 py-1.5 bg-gold-400/10 border border-gold-400/30 text-gold-400 rounded-full text-sm font-medium mb-8">
-                For Advisors
+                Engineered Beta
               </span>
-              <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-[1.1]">
-                Technology-Driven Investment Solutions{" "}
-                <span className="text-gold-400">for Advisors</span>
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-[1.1]">
+                Smart beta changed what an index owns.{" "}
+                <span className="text-gold-400">Engineered Beta changes how much risk it holds.</span>
               </h1>
               <p className="text-xl md:text-2xl text-gray-300 max-w-3xl mb-10 leading-relaxed">
-                THOR uses proprietary signal processing to systematically manage risk across model portfolios and ETFs — removing emotion and replacing it with data.
+                THOR applies signal processing, the engineering behind noise cancellation, radar and GPS, to index exposure. Rules-based model portfolios and ETFs that change total risk only when a change in trend is confirmed.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/contact" className="btn-primary text-lg px-8 py-4">
                   Open the Black Box
                 </Link>
-                <Link href="/models" className="btn-outline text-lg px-8 py-4">
-                  Explore Models
+                <Link href="/engineered-beta" className="btn-outline text-lg px-8 py-4">
+                  What Is Engineered Beta?
                 </Link>
               </div>
             </div>

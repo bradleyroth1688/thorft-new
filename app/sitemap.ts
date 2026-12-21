@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     { url: baseUrl, lastModified: today, changeFrequency: "weekly", priority: 1.0 },
     { url: `${baseUrl}/about`, lastModified: today, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${baseUrl}/engineered-beta`, lastModified: today, changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/brad-roth`, lastModified: today, changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/team`, lastModified: today, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/models`, lastModified: today, changeFrequency: "weekly", priority: 0.9 },

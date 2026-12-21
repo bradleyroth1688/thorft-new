@@ -3,6 +3,7 @@ import Image from "next/image";
 
 const footerNavigation = {
   models: [
+    { name: "Engineered Beta", href: "/engineered-beta" },
     { name: "All Models", href: "/models" },
     { name: "Sector 100", href: "/models/sector-100" },
     { name: "Low Volatility SDQ", href: "/models/low-volatility-sdq" },

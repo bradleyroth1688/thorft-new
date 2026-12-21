@@ -36,19 +36,28 @@ function RedirectModal({ open, onClose }: { open: boolean; onClose: () => void }
 
 const funds = [
   {
-    ticker: "THLV",
-    name: "Thor Equal Weight Low Volatility ETF",
-    category: "Domestic Equity — Sector-Based",
+    ticker: "THIR",
+    name: "THOR Index Rotation ETF",
+    category: "Engineered Beta",
+    index: "Seeks to track the THOR SDQ Rotation Index: the S&P 500, the Dow and the Nasdaq-100, up to fully in cash equivalents.",
   },
   {
-    ticker: "THIR",
-    name: "Thor SDQ Index Rotation ETF",
-    category: "Domestic Equity — Index Rotation",
+    ticker: "THLV",
+    name: "THOR Equal Weight Low Volatility ETF",
+    category: "Engineered Beta",
+    index: "Seeks to track the THOR Equal Weight Low Volatility Index: ten S&P 500 sectors, equal weighted, up to fully in cash equivalents.",
   },
   {
     ticker: "THMR",
-    name: "Thor AdaptiveRisk Dynamic ETF",
+    name: "THOR AdaptiveRisk Dynamic ETF",
     category: "Multi-Strategy — Sub-Advised",
+    index: "Actively managed, sub-advised by Ai Alpha LLC.",
+  },
+  {
+    ticker: "THCR",
+    name: "THOR Conservative Risk Dynamic ETF",
+    category: "Multi-Strategy — Sub-Advised",
+    index: "Actively managed, sub-advised by Ai Alpha LLC.",
   },
 ];
 
@@ -66,10 +75,10 @@ export default function FundsClient() {
             THOR Funds
           </span>
           <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-            Active ETFs Powered by <span className="text-gold-400">THOR</span>
+            ETFs Powered by <span className="text-gold-400">THOR</span>
           </h1>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto mb-4">
-            Three actively managed ETFs bringing THOR Financial Technologies&apos; proprietary signal processing and systematic risk management to the public markets.
+            Two <Link href="/engineered-beta" className="text-gold-400 underline">Engineered Beta</Link> ETFs that track THOR&apos;s published, rules-based indexes, and two actively managed multi-strategy ETFs, all listed on the NYSE.
           </p>
         </div>
       </section>
@@ -77,7 +86,7 @@ export default function FundsClient() {
       {/* Funds */}
       <section className="section-padding bg-white">
         <div className="container-max mx-auto">
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 gap-8">
             {funds.map((fund) => (
               <div key={fund.ticker} className="bg-white rounded-2xl border-2 border-navy-100 p-8 hover:border-gold-400/50 transition-colors">
                 <div className="flex items-center gap-3 mb-4">
@@ -88,7 +97,8 @@ export default function FundsClient() {
                     {fund.category}
                   </span>
                 </div>
-                <h2 className="text-2xl font-bold text-navy-800 mb-6">{fund.name}</h2>
+                <h2 className="text-2xl font-bold text-navy-800 mb-3">{fund.name}</h2>
+                <p className="text-sm text-gray-600 mb-6 leading-relaxed">{fund.index}</p>
                 <button
                   onClick={() => setShowRedirect(true)}
                   className="btn-primary w-full text-center cursor-pointer"

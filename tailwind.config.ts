@@ -20,6 +20,12 @@ const config: Config = {
           800: '#0a1628',
           900: '#060d17',
         },
+        // Engineered Beta film palette (Dec 2026 refresh)
+        ink: { DEFAULT: '#1C232B', 950: '#0E1216', 900: '#12171C', 800: '#1C232B', 700: '#242D37', 600: '#2E3843', 500: '#3A444F' },
+        steel: '#9FB0BE',
+        oath: { DEFAULT: '#D4AF5E', 600: '#B8923F' },
+        frost: '#E9EDF0',
+        ivory: '#F5F1E8',
         gold: {
           50: '#fdf9ed',
           100: '#f9efd1',
@@ -36,6 +42,7 @@ const config: Config = {
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
         serif: ['Georgia', 'Cambria', 'serif'],
+        display: ['var(--font-display)', 'Georgia', 'serif'],
       },
       animation: {
         'fade-in': 'fadeIn 0.5s ease-out',

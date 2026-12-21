@@ -32,7 +32,7 @@ const footerNavigation = {
 
 export function Footer() {
   return (
-    <footer className="bg-navy-800" aria-labelledby="footer-heading">
+    <footer className="bg-navy-900 border-t border-white/5" aria-labelledby="footer-heading">
       <h2 id="footer-heading" className="sr-only">Footer</h2>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 lg:py-16">

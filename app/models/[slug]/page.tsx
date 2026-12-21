@@ -137,12 +137,12 @@ export default function ModelDetailPage({ params }: { params: { slug: string } }
                   <h3 className="text-2xl font-bold text-navy-800">Corresponding ETF Available</h3>
                 </div>
                 <p className="text-gray-600 mb-4">
-                  The {model.name} strategy is also available as an actively managed ETF — the <strong>{model.etf.name}</strong>.
+                  The {model.name} strategy is also available as an ETF, the <strong>{model.etf.name}</strong>.
                   {model.etf.index && <> The ETF tracks the <strong>{model.etf.index}</strong>.</>}
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4">
                   <a href="https://thorfunds.com" target="_blank" rel="noopener noreferrer" className="btn-primary">Learn More at thorfunds.com</a>
-                  <Link href="/funds" className="btn-outline">View All THOR Funds</Link>
+                  <Link href="/funds" className="btn-secondary">View All THOR Funds</Link>
                 </div>
               </div>
             </div>

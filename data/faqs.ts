@@ -18,7 +18,7 @@ export const homeFaqs: FAQ[] = [
   },
   {
     question: "What ETFs does THOR manage?",
-    answer: "THOR manages three actively managed ETFs: THLV (THOR Equal Weight Low Volatility ETF), which follows the Sector 100 strategy; THIR (THOR Index Rotation ETF), which follows the Low Volatility SDQ strategy; and THMR (THOR AdaptiveRisk Dynamic ETF), an actively managed multi-asset strategy sub-advised by Ai Alpha LLC.",
+    answer: "THOR offers four ETFs listed on the NYSE. Two are Engineered Beta ETFs: the THOR Index Rotation ETF (THIR) seeks to track the THOR SDQ Rotation Index, and the THOR Equal Weight Low Volatility ETF (THLV) seeks to track the THOR Equal Weight Low Volatility Index. Two are actively managed multi-strategy ETFs sub-advised by Ai Alpha LLC: the THOR AdaptiveRisk Dynamic ETF (THMR) and the THOR Conservative Risk Dynamic ETF (THCR).",
   },
   {
     question: "What is the management fee for THOR's model portfolios?",

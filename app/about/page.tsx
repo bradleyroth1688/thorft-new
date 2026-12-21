@@ -78,8 +78,8 @@ export default function AboutPage() {
                 </div>
                 <div className="border-t border-gray-200" />
                 <div className="flex items-center gap-4">
-                  <div className="text-3xl font-bold text-gold-500 w-24 flex-shrink-0">3</div>
-                  <div className="text-gray-600">Actively managed ETFs available on the public markets</div>
+                  <div className="text-3xl font-bold text-gold-500 w-24 flex-shrink-0">4</div>
+                  <div className="text-gray-600">ETFs listed on the NYSE</div>
                 </div>
                 <div className="border-t border-gray-200" />
                 <div className="flex items-center gap-4">

@@ -35,7 +35,7 @@ const timeline = [
     date: "September 2022",
     title: "THOR Equal Weight Low Volatility ETF",
     ticker: "THLV",
-    detail: "The sector strategy arrives in an ETF wrapper on NYSE Arca.",
+    detail: "The sector strategy arrives in an ETF wrapper on the NYSE.",
   },
   {
     date: "September 2024",

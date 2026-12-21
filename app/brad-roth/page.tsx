@@ -239,7 +239,7 @@ export default function BradRothPage() {
                   The result is THOR&apos;s proprietary signal processing system — built in-house, not licensed —
                   that detects market regime changes in real time. When conditions shift, THOR&apos;s models adapt.
                   No gut instinct. No forecasts. Just data. Under Brad&apos;s leadership, THOR has grown to manage
-                  assets across six distinct model portfolios and three actively managed ETFs listed on NYSE Arca,
+                  assets across six distinct model portfolios and four ETFs listed on the NYSE,
                   serving RIA advisors nationwide.
                 </p>
               </div>

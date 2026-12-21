@@ -9,20 +9,26 @@
   body {
     @apply bg-white text-gray-900 antialiased;
   }
+  /* Dec 2026 refresh: display serif for page and section headings, as on the homepage */
+  h1, h2 {
+    font-family: var(--font-display), Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+  h1.font-bold, h2.font-bold, h1.font-semibold, h2.font-semibold { font-weight: 500; }
 }
 
 @layer components {
   .btn-primary {
-    @apply inline-flex items-center justify-center px-6 py-3 bg-gold-400 text-navy-800 font-semibold rounded-lg
+    @apply inline-flex items-center justify-center px-6 py-3 bg-gold-400 text-navy-800 font-semibold rounded-full
            hover:bg-gold-300 transition-all duration-200 text-sm;
   }
   .btn-secondary {
-    @apply inline-flex items-center justify-center px-6 py-3 bg-navy-800 text-white font-semibold rounded-lg
+    @apply inline-flex items-center justify-center px-6 py-3 bg-navy-800 text-white font-semibold rounded-full
            hover:bg-navy-700 transition-all duration-200 text-sm;
   }
   .btn-outline {
-    @apply inline-flex items-center justify-center px-6 py-3 border-2 border-gold-400 text-gold-400 font-semibold rounded-lg
-           hover:bg-gold-400 hover:text-navy-800 transition-all duration-200 text-sm;
+    @apply inline-flex items-center justify-center px-6 py-3 border border-white/30 text-white font-semibold rounded-full
+           hover:border-gold-400 hover:text-gold-400 transition-all duration-200 text-sm;
   }
   .section-padding {
     @apply py-16 md:py-24 px-4 md:px-8;
@@ -31,13 +37,19 @@
     @apply max-w-7xl mx-auto;
   }
   .card {
-    @apply bg-white rounded-xl border border-gray-100 shadow-sm p-6 hover:shadow-md transition-shadow duration-200;
+    @apply bg-white rounded-2xl border border-navy-900/[0.06] p-6 hover:border-gold-400/70 transition-colors duration-200;
   }
+  /* Page heroes: ink with a faint still of the homepage gold wave (no motion) */
   .gradient-navy {
-    background: linear-gradient(135deg, #0a1628 0%, #1a2744 50%, #0a1628 100%);
+    background:
+      linear-gradient(90deg, rgba(14,18,22,.97) 0%, rgba(14,18,22,.9) 45%, rgba(14,18,22,.72) 100%),
+      url(/media/home/wave.jpg) right center / cover no-repeat,
+      #0E1216;
   }
   .gradient-navy-gold {
-    background: linear-gradient(135deg, #0a1628 0%, #1a2744 60%, #2b200a 100%);
+    background:
+      radial-gradient(ellipse at 85% 0%, rgba(212,175,94,.18), transparent 55%),
+      linear-gradient(180deg, #12171C 0%, #0E1216 100%);
   }
   .btn-ghost {
     @apply inline-flex items-center justify-center rounded-lg px-6 py-3 text-sm text-navy-800
@@ -67,7 +79,7 @@
     break-inside: avoid;
   }
   .gradient-navy {
-    background: #0a1628 !important;
+    background: #0E1216 !important;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -84,7 +96,7 @@
     font-size: 12px;
   }
   .bg-navy-800 {
-    background-color: #0a1628 !important;
+    background-color: #1C232B !important;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -93,7 +105,7 @@
     print-color-adjust: exact;
   }
   .text-gold-400 {
-    color: #d4af37 !important;
+    color: #D4AF5E !important;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -116,7 +128,7 @@
   margin: 2rem 0;
   border-radius: 0.75rem;
   overflow: hidden;
-  background: #0a1628;
+  background: #0E1216;
 }
 .video-embed iframe {
   position: absolute;

@@ -152,7 +152,7 @@ export default function HomePage() {
             </div>
             <div className="lg:col-span-8">
               <div className="relative overflow-hidden rounded-2xl border border-ink-500/70 shadow-[0_40px_120px_-40px_rgba(212,175,94,0.35)]">
-                <video className="block w-full aspect-video bg-ink-900" src="/media/home/engineered-beta-film-v1.1.mp4" poster="/media/home/engineered-beta-film-v1.1.jpg" controls playsInline preload="none" />
+                <video className="block w-full aspect-video bg-ink-900" src="/media/home/engineered-beta-film-v1.2.mp4" poster="/media/home/engineered-beta-film-v1.2.jpg" controls playsInline preload="none" />
               </div>
               <p className="mt-3 text-xs text-steel/70">Scenes are AI-generated illustrations. Index graphics illustrate published index rules or use computer-generated data and are not actual or hypothetical performance.</p>
             </div>

@@ -13,6 +13,7 @@ import {
   inceptionLabel,
   monthRangeLabel,
 } from "@/lib/performance-period";
+import { getModelBySlug } from "@/data/models";
 import { AdvisorGate } from "@/components/AdvisorGate";
 import { PrintButton } from "./PrintButton";
 import PerformanceChart from "./PerformanceChart";
@@ -24,6 +25,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://thorft.com/models/nextgen-stock/factsheet" },
   robots: { index: false },
 };
+
+// Strategy text comes from data/models.ts so the factsheet and model page match.
+const model = getModelBySlug("nextgen-stock")!;
 
 // ─── Formatting helpers ───
 
@@ -98,7 +102,7 @@ function StatRow({
 
 // ─── Page ───
 
-export default function Sector100FactsheetPage() {
+export default function NextgenStockFactsheetPage() {
   return (
     <AdvisorGate>
     <article className="min-h-screen bg-white print:bg-white">
@@ -156,12 +160,9 @@ export default function Sector100FactsheetPage() {
             Strategy Overview
           </h2>
           <div className="text-gray-600 leading-relaxed space-y-3 max-w-4xl">
-            <p>
-              The THOR NextGen Stock model portfolio is THOR&apos;s flagship strategy, providing systematic exposure to S&P 500 sectors using an equal-weight approach with proprietary risk management. The portfolio trades sector-based ETFs representing the major sectors of the S&P 500.
-            </p>
-            <p>
-              THOR&apos;s proprietary technology continuously evaluates each sector&apos;s risk profile independently. When individual sectors rotate toward risk-off conditions, the model systematically de-risks — overweighting the strongest performing sectors and moving weaker positions to short-duration treasuries.
-            </p>
+            {model.description.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
           </div>
         </section>
 
@@ -456,18 +457,7 @@ export default function Sector100FactsheetPage() {
           </h2>
           <div className="grid md:grid-cols-2 gap-4 max-w-4xl">
             {[
-              {
-                title: "Broad Sector Exposure",
-                desc: "Full coverage across S&P 500 sectors with equal weighting eliminates concentration risk.",
-              },
-              {
-                title: "Adaptive De-Risking",
-                desc: "Proprietary signals independently evaluate each sector for risk-on/risk-off conditions.",
-              },
-              {
-                title: "100% Cash Capability",
-                desc: "Can move entirely to short-duration treasuries when systemic risk is elevated.",
-              },
+              ...model.keyFeatures.slice(0, 3).map((f) => ({ title: f.title, desc: f.description })),
               {
                 title: "0.49% Management Fee",
                 desc: "Low, transparent fee structure. All performance shown is net of the annual management fee.",

@@ -19,7 +19,7 @@ const models = [
     allocation: "100/0 Equity/Fixed Income",
     benchmark: "S&P 500",
     minimum: "$25,000",
-    highlight: "Flagship Strategy",
+    highlight: "Equal-Weight Sectors",
     etf: "THLV",
   },
   {

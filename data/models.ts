@@ -21,7 +21,7 @@ export const models: ModelData[] = [
     name: "Sector 100",
     tagline: "S&P 500 Sector-Based Adaptive Strategy",
     description: [
-      "The Sector 100 model is THOR's flagship strategy, designed to capture the growth potential of S&P 500 sectors while systematically managing downside risk. The portfolio trades sector-based ETFs representing the major sectors of the S&P 500, equally weighted across each position.",
+      "The Sector 100 model is designed to capture the growth potential of S&P 500 sectors while systematically managing downside risk. The portfolio trades sector-based ETFs representing the major sectors of the S&P 500, equally weighted across each position.",
       "THOR's proprietary technology continuously evaluates each sector's risk profile. As individual sectors rotate toward risk-off conditions, the model systematically de-risks — overweighting the strongest performing sectors and moving weaker positions to short-duration treasuries.",
       "When a majority of sectors signal risk-off, the portfolio can move entirely to 100% short-duration treasuries, seeking to preserve capital during periods of elevated systemic risk. This cascading de-risk approach allows the model to participate in upside markets while seeking to avoid significant drawdowns.",
     ],
@@ -40,7 +40,7 @@ export const models: ModelData[] = [
       { title: "Performance Overweighting", description: "Strongest sectors receive additional allocation as weaker sectors rotate out" },
     ],
     faqs: [
-      { question: "What is the THOR Sector 100 model portfolio?", answer: "The Sector 100 model is THOR's flagship strategy that trades S&P 500 sector ETFs with equal weighting. THOR's proprietary signal processing evaluates each sector independently and systematically de-risks positions to short-duration treasuries when risk is elevated, with the ability to move to 100% cash." },
+      { question: "What is the THOR Sector 100 model portfolio?", answer: "The Sector 100 model trades S&P 500 sector ETFs with equal weighting. THOR's proprietary signal processing evaluates each sector independently and systematically de-risks positions to short-duration treasuries when risk is elevated, with the ability to move to 100% cash." },
       { question: "What is the minimum investment for Sector 100?", answer: "The minimum investment for the Sector 100 model portfolio is $25,000." },
       { question: "Is there an ETF version of Sector 100?", answer: "Yes. The THOR Equal Weight Low Volatility ETF (THLV) follows the same systematic methodology as the Sector 100 model portfolio. It seeks to track the THOR Equal Weight Low Volatility Index." },
       { question: "How does Sector 100 manage risk?", answer: "Sector 100 uses THOR's proprietary signal processing to evaluate each S&P 500 sector independently. When sectors turn risk-off, they rotate to short-duration treasuries while the best-performing sectors receive overweight allocation. When a majority of sectors signal risk-off, the portfolio can move to 100% cash." },

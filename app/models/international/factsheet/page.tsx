@@ -165,8 +165,8 @@ export default function InternationalFactsheetPage() {
             <p>
               When individual country signals indicate elevated risk, those positions are
               systematically de-risked to short-duration treasuries. When a majority of country
-              allocations signal risk-off, the portfolio can move to 100% cash, providing full
-              capital protection during periods of elevated systemic risk.
+              allocations signal risk-off, the portfolio can move to 100% cash, seeking to
+              preserve capital during periods of elevated systemic risk.
             </p>
           </div>
         </section>

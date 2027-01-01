@@ -58,6 +58,17 @@ const nextConfig = {
         permanent: true,
       },
       {
+        // Dollar ALT removed from the site (Brad, 2027-01-01). It stays in THORPM.
+        source: '/models/dollar-alt/:path*',
+        destination: '/models',
+        permanent: false,
+      },
+      {
+        source: '/documents/thor-dollar-alt-factsheet.pdf',
+        destination: '/models',
+        permanent: false,
+      },
+      {
         source: '/analyze',
         destination: '/models',
         permanent: true,

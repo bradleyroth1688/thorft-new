@@ -25,7 +25,6 @@ const navigation = [
       { name: "International", href: "/models/international" },
       { name: "Levered Index", href: "/models/levered-index" },
       { name: "NextGen Stock", href: "/models/nextgen-stock" },
-      { name: "Dollar ALT", href: "/models/dollar-alt" },
       { name: "Funds", href: "/funds" },
     ],
   },

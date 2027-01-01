@@ -25,13 +25,12 @@ THOR builds systematic investment strategies that use proprietary signal process
 
 ## Key Offerings
 
-### Model Portfolios (6 strategies)
+### Model Portfolios (5 strategies)
 - **Sector 100** — S&P 500 sector-based, equally weighted, with cascading de-risk. Minimum: $25,000. Benchmark: S&P 500.
 - **Low Volatility SDQ** — Trades S&P 500, Dow Jones, and Nasdaq 100 with cascading risk-off. Minimum: $5,000. Benchmark: S&P 500.
 - **International** — Top 10 countries by market cap, equally weighted with country-level risk management. Minimum: $5,000. Benchmark: Total World Stock.
 - **Levered Index** — Dual-signal framework for leveraged, standard, and buffered S&P 500 exposure. Minimum: $5,000. Benchmark: S&P 500.
 - **NextGen Stock** — Concentrated 8–12 high-growth stocks with systematic de-risk. Minimum: $50,000. Benchmark: Growth Innovation.
-- **Dollar ALT** — 60% gold / 40% silver with precious metals risk management. Minimum: $5,000. Benchmark: Precious Metals Basket.
 
 All model performance is hypothetical and net of a 0.49% management fee.
 

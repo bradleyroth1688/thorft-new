@@ -14,7 +14,7 @@ export const homeFaqs: FAQ[] = [
   },
   {
     question: "What model portfolios does THOR offer?",
-    answer: "THOR offers six distinct model portfolios: Sector 100 (S&P 500 sectors), Low Volatility SDQ (S&P 500, Dow Jones, Nasdaq 100 rotation), International (top 10 countries by market cap), Levered Index (enhanced S&P 500 with dual signals), NextGen Stock (8–12 concentrated growth positions), and Dollar ALT (60/40 gold/silver precious metals). All are powered by the same proprietary risk management system.",
+    answer: "THOR offers five distinct model portfolios: Sector 100 (S&P 500 sectors), Low Volatility SDQ (S&P 500, Dow Jones, Nasdaq 100 rotation), International (top 10 countries by market cap), Levered Index (enhanced S&P 500 with dual signals), and NextGen Stock (8–12 concentrated growth positions). All are powered by the same proprietary risk management system.",
   },
   {
     question: "What ETFs does THOR manage?",
@@ -41,7 +41,7 @@ export const homeFaqs: FAQ[] = [
 export const modelsFaqs: FAQ[] = [
   {
     question: "What is the minimum investment for THOR's model portfolios?",
-    answer: "Minimum investments vary by model: Sector 100 requires $25,000, NextGen Stock requires $50,000, and the remaining four models (Low Volatility SDQ, International, Levered Index, and Dollar ALT) each require $5,000.",
+    answer: "Minimum investments vary by model: Sector 100 requires $25,000, NextGen Stock requires $50,000, and the remaining three models (Low Volatility SDQ, International, and Levered Index) each require $5,000.",
   },
   {
     question: "How does THOR's cascading de-risk process work?",
@@ -53,11 +53,11 @@ export const modelsFaqs: FAQ[] = [
   },
   {
     question: "Can I combine multiple THOR models in one portfolio?",
-    answer: "Yes. THOR's models are designed with distinct risk/return profiles and can be combined to create diversified portfolios. For example, an advisor might pair Sector 100 (domestic equity core) with International (global diversification) and Dollar ALT (alternative/metals exposure). Contact THOR for guidance on portfolio construction.",
+    answer: "Yes. THOR's models are designed with distinct risk/return profiles and can be combined to create diversified portfolios. For example, an advisor might pair Sector 100 (domestic equity core) with International (global diversification). Contact THOR for guidance on portfolio construction.",
   },
   {
     question: "What benchmarks does THOR use?",
-    answer: "Each model has a specific benchmark: Sector 100, Low Volatility SDQ, Levered Index, and NextGen Stock benchmark against the S&P 500 or comparable growth indices. International benchmarks against a total world stock measure. Dollar ALT benchmarks against a precious metals basket.",
+    answer: "Each model has a specific benchmark: Sector 100, Low Volatility SDQ, Levered Index, and NextGen Stock benchmark against the S&P 500 or comparable growth indices. International benchmarks against a total world stock measure.",
   },
   {
     question: "How often do THOR's models trade?",

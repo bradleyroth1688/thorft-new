@@ -191,40 +191,6 @@ export const models: ModelData[] = [
     factsheetUrl: "/models/nextgen-stock/factsheet",
     category: "Growth Equity",
   },
-  {
-    slug: "dollar-alt",
-    name: "Dollar ALT",
-    tagline: "Precious Metals Strategy with Systematic Risk Management",
-    description: [
-      "The Dollar ALT model provides systematic exposure to precious metals — specifically gold and silver — as a dollar diversification and alternative asset strategy. When risk-on, the portfolio maintains a 60% gold / 40% silver allocation through precious metals ETFs.",
-      "THOR's proprietary technology monitors each metals position independently. When either gold or silver signals risk-off, that position rotates to short-duration treasuries (cash). This is designed to avoid holding metals during periods of weakness while maintaining exposure during periods of strength.",
-      "The Dollar ALT strategy serves as a true alternative allocation within an advisor's portfolio construction — providing non-correlated exposure to precious metals with the same systematic risk management framework applied across all THOR models.",
-    ],
-    howItWorks: [
-      "Risk-on allocation: 60% gold ETF / 40% silver ETF",
-      "Proprietary signals evaluate gold and silver independently",
-      "Risk-off on either metal: that position rotates to short-term treasuries",
-      "Both risk-off: 100% short-duration treasuries",
-      "Dollar diversification through precious metals exposure",
-      "Non-correlated alternative asset with systematic risk management",
-    ],
-    keyFeatures: [
-      { title: "Dollar Diversification", description: "Precious metals provide non-correlated exposure and potential hedge against currency debasement" },
-      { title: "60/40 Gold/Silver", description: "Balanced precious metals allocation with gold as the anchor and silver for additional upside" },
-      { title: "Independent Evaluation", description: "Each metal is evaluated separately — silver can be risk-off while gold remains risk-on, and vice versa" },
-      { title: "Alternative Asset Class", description: "True alternative strategy that adds non-equity, non-fixed income diversification to portfolios" },
-    ],
-    faqs: [
-      { question: "What is the THOR Dollar ALT model?", answer: "Dollar ALT is a precious metals strategy that allocates 60% to gold and 40% to silver when risk-on. Each metal is evaluated independently by THOR's proprietary technology — if either signals risk-off, that position rotates to short-term treasuries. It provides dollar diversification and non-correlated alternative exposure." },
-      { question: "Why include precious metals in a portfolio?", answer: "Precious metals provide non-correlated exposure that can serve as a potential hedge against currency debasement and inflation. The Dollar ALT model adds a true alternative asset class that behaves differently from equities and fixed income." },
-      { question: "Can gold be risk-on while silver is risk-off?", answer: "Yes. THOR evaluates each metal independently. Gold can remain in the portfolio while silver moves to cash, and vice versa. This granular approach avoids the all-or-nothing problem of most precious metals strategies." },
-    ],
-    allocation: "60/40 Gold/Silver",
-    benchmark: "Precious Metals Basket",
-    minimum: "$5,000",
-    factsheetUrl: "/models/dollar-alt/factsheet",
-    category: "Alternatives",
-  },
 ];
 
 export function getModelBySlug(slug: string): ModelData | undefined {

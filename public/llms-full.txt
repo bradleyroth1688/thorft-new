@@ -22,7 +22,7 @@ To eliminate the behavioral biases that destroy investor wealth by replacing emo
 
 ### Scale
 - NYSE Arca listed ETFs and model portfolios — managing systematic strategies since 2020
-- 6 distinct model portfolios
+- 5 distinct model portfolios
 - 3 actively managed ETFs
 - 110+ podcast episodes
 - Featured on ETF.com, Schwab Network, InvestmentNews, Yahoo Finance, FinTech TV, NYSE
@@ -81,15 +81,6 @@ All model portfolio performance is hypothetical, back-tested, and net of a 0.49%
 - **Minimum Investment:** $50,000
 - **Factsheet:** https://thorft.com/documents/thor-nextgen-stock-factsheet.pdf
 
-### 6. Dollar ALT
-- **Category:** Alternatives
-- **URL:** https://thorft.com/models/dollar-alt
-- **Strategy:** Precious metals allocation with 60% gold ETF / 40% silver ETF when risk-on. Each metal is evaluated independently — if either signals risk-off, that position rotates to short-term treasuries. Both off = 100% cash. Provides dollar diversification and non-correlated alternative exposure.
-- **Allocation:** 60/40 Gold/Silver
-- **Benchmark:** Precious Metals Basket
-- **Minimum Investment:** $5,000
-- **Factsheet:** https://thorft.com/documents/thor-dollar-alt-factsheet.pdf
-
 ---
 
 ## Active ETFs
@@ -121,7 +112,7 @@ Full ETF details and prospectus: https://thorft.com/funds
 ## Leadership
 
 ### Brad Roth — Founder & Chief Investment Officer
-Brad Roth brings over two decades of experience in quantitative finance and signal processing. He built THOR's proprietary methodology from the ground up, applying signal processing techniques from telecommunications and defense to financial markets. Under his leadership, THOR has grown to six model portfolios and three actively managed ETFs, managing systematic strategies since 2020.
+Brad Roth brings over two decades of experience in quantitative finance and signal processing. He built THOR's proprietary methodology from the ground up, applying signal processing techniques from telecommunications and defense to financial markets. Under his leadership, THOR has grown to five model portfolios and three actively managed ETFs, managing systematic strategies since 2020.
 
 Brad hosts "Behind the Ticker," a podcast with 110+ episodes featuring in-depth conversations with the people building today's most innovative ETFs. He is also the author of "Little Reasons, Big Consequences: Why Your Investment Returns Stink."
 

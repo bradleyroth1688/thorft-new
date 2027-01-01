@@ -51,7 +51,7 @@ export default function AdvisorsPage() {
         <div className="container-max mx-auto">
           <h2 className="text-3xl font-bold text-navy-800 mb-3">Model Factsheets</h2>
           <p className="text-gray-600 mb-10 max-w-3xl">
-            Strategy mechanics, hypothetical performance, and risk statistics for each of THOR&apos;s six
+            Strategy mechanics, hypothetical performance, and risk statistics for each of THOR&apos;s five
             model portfolios.
           </p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

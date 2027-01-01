@@ -7,7 +7,7 @@ import { breadcrumbSchema, faqSchema, webPageSchema } from "@/data/schemas";
 
 export const metadata: Metadata = {
   title: "Model Portfolios — Systematic Investment Strategies for Advisors",
-  description: "THOR Financial Technologies offers six adaptive model portfolios for RIA advisors: Sector 100, Low Volatility SDQ, International, Levered Index, NextGen Stock, and Dollar ALT. All use proprietary signal processing with the ability to go to 100% cash. Management fee: 0.49%.",
+  description: "THOR Financial Technologies offers five adaptive model portfolios for RIA advisors: Sector 100, Low Volatility SDQ, International, Levered Index, and NextGen Stock. All use proprietary signal processing with the ability to go to 100% cash. Management fee: 0.49%.",
   alternates: { canonical: "https://thorft.com/models" },
 };
 
@@ -59,15 +59,6 @@ const models = [
     minimum: "$50,000",
     highlight: "High Conviction",
   },
-  {
-    name: "Dollar ALT",
-    slug: "dollar-alt",
-    description: "Precious metals allocation strategy with 60% gold and 40% silver when risk-on. Systematic risk management for dollar diversification.",
-    allocation: "60/40 Gold/Silver",
-    benchmark: "Precious Metals Basket",
-    minimum: "$5,000",
-    highlight: "Alternatives",
-  },
 ];
 
 export default function ModelsPage() {
@@ -75,7 +66,7 @@ export default function ModelsPage() {
     <>
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Model Portfolios", url: "/models" }])} />
       <JsonLd data={faqSchema(modelsFaqs)} />
-      <JsonLd data={webPageSchema({ name: "THOR Model Portfolios", description: "Six adaptive model portfolios powered by proprietary signal processing.", url: "/models" })} />
+      <JsonLd data={webPageSchema({ name: "THOR Model Portfolios", description: "Five adaptive model portfolios powered by proprietary signal processing.", url: "/models" })} />
       {/* Hero */}
       <section className="gradient-navy text-white py-20 md:py-28">
         <div className="container-max mx-auto">
@@ -86,7 +77,7 @@ export default function ModelsPage() {
             Adaptive Model <span className="text-gold-400">Portfolios</span>
           </h1>
           <p className="text-xl text-gray-300 max-w-3xl leading-relaxed">
-            Six distinct strategies, one unifying principle: systematic risk management powered by proprietary signal processing. Each model is designed to adapt to changing market conditions in real time.
+            Five distinct strategies, one unifying principle: systematic risk management powered by proprietary signal processing. Each model is designed to adapt to changing market conditions in real time.
           </p>
         </div>
       </section>

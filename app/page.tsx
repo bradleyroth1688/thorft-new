@@ -45,16 +45,10 @@ const models = [
     benchmark: "Growth Innovation",
     href: "/models/nextgen-stock",
   },
-  {
-    name: "Dollar ALT",
-    description: "Precious metals allocation strategy with 60% gold and 40% silver. Systematic risk management with dollar diversification exposure.",
-    benchmark: "Precious Metals Basket",
-    href: "/models/dollar-alt",
-  },
 ];
 
 const stats: { value: string; label: string; href?: string }[] = [
-  { value: "6", label: "Model portfolios", href: "/models" },
+  { value: "5", label: "Model portfolios", href: "/models" },
   { value: "4", label: "ETFs on the NYSE", href: "/funds" },
   { value: "2020", label: "Live since", href: "/track-record" },
   { value: "100%", label: "Cash capability" },
@@ -67,7 +61,7 @@ const generations = [
 ];
 
 const pillars = [
-  { k: "01", t: "Model portfolios", d: "Six model portfolios across domestic equity, international, leveraged, growth and alternatives. Each one runs on the same signal process.", href: "/models" },
+  { k: "01", t: "Model portfolios", d: "Five model portfolios across domestic equity, international, leveraged and growth. Each one runs on the same signal process.", href: "/models" },
   { k: "02", t: "ETFs on the NYSE", d: "Two Engineered Beta ETFs that track THOR's published indexes, and two actively managed, sub-advised multi-strategy ETFs.", href: "/funds" },
   { k: "03", t: "Research and education", d: "A published book, the Behind the Ticker podcast and a daily market note, written for the questions advisors ask before they allocate.", href: "/insights" },
 ];
@@ -219,7 +213,7 @@ export default function HomePage() {
             <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
               <div className="max-w-2xl">
                 <p className="text-oath text-xs font-bold tracking-[0.35em] mb-4">MODEL PORTFOLIOS</p>
-                <h2 className="font-display text-4xl md:text-5xl leading-tight">Six adaptive models.</h2>
+                <h2 className="font-display text-4xl md:text-5xl leading-tight">Five adaptive models.</h2>
                 <p className="mt-4 text-steel">Each has its own risk and return profile. All run on THOR&apos;s proprietary signal processing.</p>
               </div>
               <Link href="/models" className="text-oath font-semibold hover:underline underline-offset-4">All models &rarr;</Link>

@@ -6,7 +6,7 @@ import WhitepaperForm from "@/components/WhitepaperForm";
 
 export const metadata: Metadata = {
   title: "Advisor Resources — Factsheets, Whitepaper & Educational Content",
-  description: "Download THOR model portfolio factsheets for all six strategies, access the Signal Processing 101 whitepaper, and explore educational resources. All factsheets include full hypothetical performance disclosures.",
+  description: "Download THOR model portfolio factsheets for all five strategies, access the Signal Processing 101 whitepaper, and explore educational resources. All factsheets include full hypothetical performance disclosures.",
   alternates: { canonical: "https://thorft.com/resources" },
   openGraph: {
     title: "Advisor Resources | THOR Financial Technologies",
@@ -27,7 +27,6 @@ const factsheets = [
   { name: "International", href: "/documents/thor-international-factsheet.pdf" },
   { name: "Levered Index", href: "/documents/thor-levered-index-factsheet.pdf" },
   { name: "NextGen Stock", href: "/documents/thor-nextgen-stock-factsheet.pdf" },
-  { name: "Dollar ALT", href: "/documents/thor-dollar-alt-factsheet.pdf" },
 ];
 
 export default function ResourcesPage() {
@@ -165,7 +164,7 @@ export default function ResourcesPage() {
               <h3 className="font-bold text-navy-800 group-hover:text-gold-600 transition-colors mb-2">
                 Model Details
               </h3>
-              <p className="text-sm text-gray-600">In-depth strategy descriptions for all 6 models</p>
+              <p className="text-sm text-gray-600">In-depth strategy descriptions for all 5 models</p>
             </Link>
             <a href="https://thorft.beehiiv.com" target="_blank" rel="noopener noreferrer" className="card group text-center hover:border-gold-400/50">
               <div className="text-4xl mb-4">📡</div>
